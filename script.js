@@ -1,8 +1,8 @@
 const member = {
     name: "ZULFAN FIRDAUS",
     initial: "ZF",
-    username: "ISI_USERNAME",
-    password: "ISI_PASSWORD_DEMO",
+    username: "zeyynouzenn",
+    password: "gtwmlspgnbltruck",
     destination: "https://shadowwzeyy-ctrl.github.io/MAIN-PAGE/"
 };
 
